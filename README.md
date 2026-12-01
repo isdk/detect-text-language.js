@@ -26,25 +26,25 @@ npm install @isdk/detect-text-language
 ### Detect Language Name or ISO Code
 
 ```typescript
-import { detectTextLanguage } from '@isdk/detect-text-language';
+import { detectTextLanguage } from '@isdk/detect-text-language'
 
 // Detect language name
-const text = "Hola, ¿cómo estás?";
-const languageName = await detectTextLanguage(text);
-console.log(languageName); // Output: "Spanish"
+const text = 'Hola, ¿cómo estás?'
+const languageName = await detectTextLanguage(text)
+console.log(languageName) // Output: "Spanish"
 
 // Detect ISO 639-1 code
-const isoCode = await detectTextLanguage(text, { isoCode: true });
-console.log(isoCode); // Output: "es"
+const isoCode = await detectTextLanguage(text, { isoCode: true })
+console.log(isoCode) // Output: "es"
 ```
 
 ### Get Full Language Information
 
 ```typescript
-import { detectTextLangEx } from '@isdk/detect-text-language';
+import { detectTextLangEx } from '@isdk/detect-text-language'
 
-const result = detectTextLangEx("Bonjour le monde!");
-console.log(result);
+const result = detectTextLangEx('Bonjour le monde!')
+console.log(result)
 /* Output:
 {
   iso6391: 'fr',
@@ -60,9 +60,9 @@ console.log(result);
 
 ```typescript
 interface IDetectLanguageOptions {
-  isoCode?: boolean;          // Whether to return ISO 639-1 code (default returns name)
-  langSubset?: string[];      // Restrict the range of languages to detect (array of ISO 639-1 codes)
-  threshold?: number;         // Confidence threshold (default 0.1)
+  isoCode?: boolean // Whether to return ISO 639-1 code (default returns name)
+  langSubset?: string[] // Restrict the range of languages to detect (array of ISO 639-1 codes)
+  threshold?: number // Confidence threshold (default 0.1)
 }
 ```
 
@@ -72,17 +72,17 @@ Restrict Language Detection Range
 
 ```typescript
 // Only detect Chinese or English
-const options = { langSubset: ['zh', 'en'] };
-const result = detectTextLanguage("你好，世界！", options);
+const options = { langSubset: ['zh', 'en'] }
+const result = detectTextLanguage('你好，世界！', options)
 ```
 
 ## API Documentation
 
-* detectTextLanguage(text: string, options?: IDetectLanguageOptions)
-  * Returns language name or ISO code (depending on isoCode option)
-  * Returns undefined when confidence is below the threshold or detection fails
-* detectTextLangEx(text: string, options?: IDetectLanguageOptions)
-  * Returns an object containing the following information:
+- detectTextLanguage(text: string, options?: IDetectLanguageOptions)
+  - Returns language name or ISO code (depending on isoCode option)
+  - Returns undefined when confidence is below the threshold or detection fails
+- detectTextLangEx(text: string, options?: IDetectLanguageOptions)
+  - Returns an object containing the following information:
 
   ```ts
   {

@@ -2,3 +2,8 @@ node_modules
 dist
 web
 docs
+
+# 测试用 fixture，格式化会改变其内容
+**/__fixtures__/
+*.fixture.*
+test/**/*.md

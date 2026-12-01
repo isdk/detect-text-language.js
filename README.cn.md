@@ -26,25 +26,25 @@ npm install @isdk/detect-text-language
 ### 检测语言名称或ISO代码
 
 ```typescript
-import { detectTextLanguage } from '@isdk/detect-text-language';
+import { detectTextLanguage } from '@isdk/detect-text-language'
 
 // 检测语言名称
-const text = "Hola, ¿cómo estás?";
-const languageName = await detectTextLanguage(text);
-console.log(languageName); // 输出："Spanish"
+const text = 'Hola, ¿cómo estás?'
+const languageName = await detectTextLanguage(text)
+console.log(languageName) // 输出："Spanish"
 
 // 检测ISO 639-1代码
-const isoCode = await detectTextLanguage(text, { isoCode: true });
-console.log(isoCode); // 输出："es"
+const isoCode = await detectTextLanguage(text, { isoCode: true })
+console.log(isoCode) // 输出："es"
 ```
 
 ### 获取完整语言信息
 
 ```ts
-import { detectTextLangEx } from '@isdk/detect-text-language';
+import { detectTextLangEx } from '@isdk/detect-text-language'
 
-const result = detectTextLangEx("Bonjour le monde!");
-console.log(result);
+const result = detectTextLangEx('Bonjour le monde!')
+console.log(result)
 /* 输出:
 {
   iso6391: 'fr',
@@ -60,9 +60,9 @@ console.log(result);
 
 ```typescript
 interface IDetectLanguageOptions {
-  isoCode?: boolean;          // 是否返回ISO 639-1代码（默认返回名称）
-  langSubset?: string[];      // 限制检测的语言范围（ISO 639-1代码数组）
-  threshold?: number;         // 置信度阈值（默认0.1）
+  isoCode?: boolean // 是否返回ISO 639-1代码（默认返回名称）
+  langSubset?: string[] // 限制检测的语言范围（ISO 639-1代码数组）
+  threshold?: number // 置信度阈值（默认0.1）
 }
 ```
 
@@ -72,17 +72,17 @@ interface IDetectLanguageOptions {
 
 ```typescript
 // 仅检测中文或英文
-const options = { langSubset: ['zh', 'en'] };
-const result = detectTextLanguage("你好，世界！", options);
+const options = { langSubset: ['zh', 'en'] }
+const result = detectTextLanguage('你好，世界！', options)
 ```
 
 ## API 文档
 
-* `detectTextLanguage(text: string, options?: IDetectLanguageOptions)`
-  * 返回语言名称或ISO代码（根据isoCode选项）
-  * 当置信度低于阈值或无法检测时返回undefined
-* `detectTextLangEx(text: string, options?: IDetectLanguageOptions)`
-  * 返回包含以下信息的对象:
+- `detectTextLanguage(text: string, options?: IDetectLanguageOptions)`
+  - 返回语言名称或ISO代码（根据isoCode选项）
+  - 当置信度低于阈值或无法检测时返回undefined
+- `detectTextLangEx(text: string, options?: IDetectLanguageOptions)`
+  - 返回包含以下信息的对象:
 
   ```ts
   {
