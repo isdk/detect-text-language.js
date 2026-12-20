@@ -35,23 +35,23 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "eld": "^1.0.0",
+    "eld": "^2.1.1",
     "iso-639-3": "^3.0.1"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.3.0",
+    "@antfu/eslint-config": "^10.0.0",
     "@types/jest": "^30.0.0",
-    "@typescript-eslint/eslint-plugin": "~8.71.1",
-    "eslint": "^10.8.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-tsdoc": "^0.5.2",
-    "prettier": "^3.9.10",
-    "tsup": "^8.5.1",
+    "@typescript-eslint/eslint-plugin": "~8.76.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-tsdoc": "^0.5.4",
+    "prettier": "^3.10.3",
+    "tsup": "^9.0.0",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-markdown": "^4.13.1",
+    "typedoc-plugin-markdown": "^4.14.1",
     "typescript": "~5.7.3",
-    "vite": "^8.3.3",
-    "vitest": "^5.0.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
     "prettier-plugin-markdown-table-layout": "^0.2.1"
   },
   "files": [
