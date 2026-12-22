@@ -1,4 +1,5 @@
-import { eld } from 'eld'
+// static entry preloads the same M60 database as eld v1's default entry; the dynamic 'eld' entry requires await load()
+import { eld } from 'eld/medium'
 import {iso6393} from 'iso-639-3'
 import { CountryCodes, CountryNames } from './country-codes'
 
@@ -16,10 +17,10 @@ export interface IDetectLanguageOptions {
 function dynamicLangSubset(langSubset?: string[]) {
   if (langSubset?.length) {
     isSubset = true
-    eld.dynamicLangSubset(langSubset)
+    eld.setLanguageSubset(langSubset)
   } else if (isSubset) {
     isSubset = false
-    eld.dynamicLangSubset(false)
+    eld.setLanguageSubset(false)
   }
 }
 
