@@ -1,4 +1,4 @@
-[**@isdk/detect-text-language**](../README.md) • **Docs**
+[**@isdk/detect-text-language**](../README.md)
 
 ***
 
@@ -8,7 +8,9 @@
 
 > `const` **CountryCodes**: `object`
 
-## Type declaration
+Defined in: [country-codes.ts:1](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/country-codes.ts#L1)
+
+## Type Declaration
 
 ### AD
 
@@ -1013,7 +1015,3 @@
 ### ZW
 
 > **ZW**: `string` = `"en-ZW,sn,nr,nd"`
-
-## Defined in
-
-[country-codes.ts:1](https://github.com/isdk/detect-text-language.js/blob/55c5de458aba5390ac483a68576a169ee5b00681/src/country-codes.ts#L1)

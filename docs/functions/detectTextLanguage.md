@@ -1,4 +1,4 @@
-[**@isdk/detect-text-language**](../README.md) • **Docs**
+[**@isdk/detect-text-language**](../README.md)
 
 ***
 
@@ -6,7 +6,9 @@
 
 # Function: detectTextLanguage()
 
-> **detectTextLanguage**(`text`, `options`): `undefined` \| `string`
+> **detectTextLanguage**(`text`, `options?`): `string` \| `undefined`
+
+Defined in: [detect-text-lang-eld.ts:45](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/detect-text-lang-eld.ts#L45)
 
 detects the language of the given text.
 
@@ -15,17 +17,21 @@ it attempts to match the detected language to the ISO 639-3 standard code.
 
 ## Parameters
 
-• **text**: `string`
+### text
+
+`string`
 
 The text whose language is to be detected.
 
-• **options**: [`IDetectLanguageOptions`](../interfaces/IDetectLanguageOptions.md) = `{}`
+### options?
+
+[`IDetectLanguageOptions`](../interfaces/IDetectLanguageOptions.md) = `{}`
 
 Additional options, such as requesting an ISO code match.
 
 ## Returns
 
-`undefined` \| `string`
+`string` \| `undefined`
 
 The detected language name or ISO 639-1 code. If the `isoCode` option was specified and a match was found, returns the ISO 639-1 code;
 otherwise, returns the raw result from the language detector, return undefined if no detector.
@@ -36,7 +42,3 @@ otherwise, returns the raw result from the language detector, return undefined i
 await detectTextLanguage("in the world!", { isoCode: true });
 // Returns 'en' assuming the detector recognizes English and ISO code option is used.
 ```
-
-## Defined in
-
-[detect-text-lang-eld.ts:44](https://github.com/isdk/detect-text-language.js/blob/55c5de458aba5390ac483a68576a169ee5b00681/src/detect-text-lang-eld.ts#L44)

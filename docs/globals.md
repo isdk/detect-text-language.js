@@ -1,4 +1,4 @@
-[**@isdk/detect-text-language**](README.md) • **Docs**
+[**@isdk/detect-text-language**](README.md)
 
 ***
 

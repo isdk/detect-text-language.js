@@ -1,4 +1,4 @@
-[**@isdk/detect-text-language**](../README.md) • **Docs**
+[**@isdk/detect-text-language**](../README.md)
 
 ***
 
@@ -6,32 +6,28 @@
 
 # Interface: IDetectLanguageOptions
 
+Defined in: [detect-text-lang-eld.ts:10](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/detect-text-lang-eld.ts#L10)
+
 ## Properties
 
 ### isoCode?
 
-> `optional` **isoCode**: `boolean`
+> `optional` **isoCode?**: `boolean`
 
-#### Defined in
-
-[detect-text-lang-eld.ts:10](https://github.com/isdk/detect-text-language.js/blob/55c5de458aba5390ac483a68576a169ee5b00681/src/detect-text-lang-eld.ts#L10)
+Defined in: [detect-text-lang-eld.ts:11](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/detect-text-lang-eld.ts#L11)
 
 ***
 
 ### langSubset?
 
-> `optional` **langSubset**: `string`[]
+> `optional` **langSubset?**: `string`[]
 
-#### Defined in
-
-[detect-text-lang-eld.ts:11](https://github.com/isdk/detect-text-language.js/blob/55c5de458aba5390ac483a68576a169ee5b00681/src/detect-text-lang-eld.ts#L11)
+Defined in: [detect-text-lang-eld.ts:12](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/detect-text-lang-eld.ts#L12)
 
 ***
 
 ### threshold?
 
-> `optional` **threshold**: `number`
+> `optional` **threshold?**: `number`
 
-#### Defined in
-
-[detect-text-lang-eld.ts:13](https://github.com/isdk/detect-text-language.js/blob/55c5de458aba5390ac483a68576a169ee5b00681/src/detect-text-lang-eld.ts#L13)
+Defined in: [detect-text-lang-eld.ts:14](https://github.com/isdk/detect-text-language.js/blob/b8442351fc9be266e24bdc08382f4a630fb9e0fb/src/detect-text-lang-eld.ts#L14)
