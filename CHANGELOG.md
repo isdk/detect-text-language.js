@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.3](https://github.com/isdk/detect-text-language.js/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+### Bug Fixes
+
+* adapt to eld v2 breaking changes (static entry preload, setLanguageSubset rename) ([35b84d9](https://github.com/isdk/detect-text-language.js/commit/35b84d9df2e11ccab85368ad4095c6c87ee39bf5))
+* **tsconfig:** exclude src/old from release build, add noEmit to editor config ([b844235](https://github.com/isdk/detect-text-language.js/commit/b8442351fc9be266e24bdc08382f4a630fb9e0fb))
+
 ## [0.1.2](https://github.com/isdk/detect-text-language.js/compare/v0.1.1...v0.1.2) (2024-10-19)
 
 ### Features
